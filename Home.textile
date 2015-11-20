@@ -1,0 +1,10 @@
+h1. Welcome to the test wiki!
+
+!imagen/marte.jpg!
+
+h2. Hola
+
+h3. Que feo
+
+
+
