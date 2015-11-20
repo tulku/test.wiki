@@ -2,4 +2,4 @@
 
 Welcome to the test wiki!
 
-[[images/marte.jpg]]
+![imagen de martes](images/marte.jpg)
