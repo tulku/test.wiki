@@ -1,10 +1,10 @@
-h1. Welcome to the test wiki!
+# Welcome to the test wiki!
 
-!imagen/marte.jpg!
+[[imagen/marte.jpg]]
 
-h2. Hola
+## Hola
 
-h3. Que feo
+### Que feo
 
 
 
